@@ -12,9 +12,16 @@
 			<copyright>copyright by Moonhalf.</copyright>
 		
 		
-			<lastBuildDate>Mon, 02 Nov 2026 19:40:13 +0800</lastBuildDate>
+			<lastBuildDate>Mon, 09 Nov 2026 12:48:13 +0800</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/zh-cn/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>统计学补完02</title>
+				<link>http://localhost:1313/zh-cn/posts/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E8%A1%A5%E5%AE%8C02/</link>
+				<pubDate>Mon, 09 Nov 2026 12:48:13 +0800</pubDate>
+				<guid>http://localhost:1313/zh-cn/posts/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E8%A1%A5%E5%AE%8C02/</guid>
+				<description>&lt;h2 id=&#34;决策树&#34;&gt;决策树&lt;/h2&gt;</description>
+			</item>
 			<item>
 				<title>统计学补完01</title>
 				<link>http://localhost:1313/zh-cn/posts/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E8%A1%A5%E5%AE%8C01/</link>
